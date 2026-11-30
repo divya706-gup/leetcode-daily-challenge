@@ -3,10 +3,10 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-138-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-139-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-38-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-64-yellow?style=flat-square)
-![Hard](https://img.shields.io/badge/Hard-33-red?style=flat-square)
+![Hard](https://img.shields.io/badge/Hard-34-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
 |---|---------|------------|----------|--------|
@@ -148,4 +148,5 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 2124 |[Check If All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/?envType=daily-question&envId=2026-11-22)|🟢 Easy |`chooseatype` | Nov 22, 2026 |
 | 1352 |[Product Of Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/?envType=daily-question&envId=2026-11-23)|🟡 Medium |`chooseatype` | Nov 23, 2026 |
 | 3411 |[Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/?envType=daily-question&envId=2026-11-24)|🟢 Easy |`chooseatype` | Nov 24, 2026 |
-*Last updated:Tue,24 Nov 2026 06 :23am
+| 3934 |[Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/?envType=daily-question&envId=2026-11-25)|🔴 Hard|`chooseatype` |Nov 25, 2026 |
+*Last updated:Wed,25 Nov 2026 06 :23pm

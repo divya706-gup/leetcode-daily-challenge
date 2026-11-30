@@ -3,8 +3,8 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-140-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-38-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-141-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-39-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-65-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-34-red?style=flat-square)
 
@@ -149,5 +149,6 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 1352 |[Product Of Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/?envType=daily-question&envId=2026-11-23)|🟡 Medium |`chooseatype` | Nov 23, 2026 |
 | 3411 |[Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/?envType=daily-question&envId=2026-11-24)|🟢 Easy |`chooseatype` | Nov 24, 2026 |
 | 3934 |[Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/?envType=daily-question&envId=2026-11-25)|🔴 Hard|`chooseatype` |Nov 25, 2026 |
+| 3360 |[Stone Removal Game](https://leetcode.com/problems/stone-removal-game/?envType=daily-question&envId=2026-11-26)|🟢 Easy |`chooseatype` | Nov 26, 2026 |
 | 1357 |[Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/?envType=daily-question&envId=2026-11-30)|🟡 Medium |`chooseatype` | Nov 30, 2026 |
 *Last updated:Tue,30 Nov 2026 06 :23pm

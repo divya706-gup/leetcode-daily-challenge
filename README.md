@@ -3,10 +3,10 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-143-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-144-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-39-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-67-yellow?style=flat-square)
-![Hard](https://img.shields.io/badge/Hard-34-red?style=flat-square)
+![Hard](https://img.shields.io/badge/Hard-35-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
 |---|---------|------------|----------|--------|
@@ -152,5 +152,6 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 3360 |[Stone Removal Game](https://leetcode.com/problems/stone-removal-game/?envType=daily-question&envId=2026-11-26)|🟢 Easy |`chooseatype` | Nov 26, 2026 |
 | 3946 |[Maximum Number Of Items From Sales I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/?envType=daily-question&envId=2026-11-27)|🟡 Medium |`chooseatype` | Nov 27, 2026 |
 | 3947 |[Maximum Number Of Items From Sales II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28)|🟡 Medium |`chooseatype` | Nov 28, 2026 |
+| 2076 |[Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/?envType=daily-question&envId=2026-11-29)|🔴 Hard|`chooseatype` |Nov 29, 2026 |
 | 1357 |[Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/?envType=daily-question&envId=2026-11-30)|🟡 Medium |`chooseatype` | Nov 30, 2026 |
 *Last updated:Tue,30 Nov 2026 06 :23pm

@@ -3,9 +3,9 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-144-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-145-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-39-brightgreen?style=flat-square)
-![Medium](https://img.shields.io/badge/Medium-67-yellow?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-68-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-35-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
@@ -154,4 +154,5 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 3947 |[Maximum Number Of Items From Sales II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28)|🟡 Medium |`chooseatype` | Nov 28, 2026 |
 | 2076 |[Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/?envType=daily-question&envId=2026-11-29)|🔴 Hard|`chooseatype` |Nov 29, 2026 |
 | 1357 |[Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/description/?envType=daily-question&envId=2026-11-30)|🟡 Medium |`chooseatype` | Nov 30, 2026 |
+| 1201 |[Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)|🟡 Medium |`chooseatype` | Dec 01, 2026 |
 *Last updated:Tue,30 Nov 2026 06 :23pm

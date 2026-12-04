@@ -3,8 +3,8 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-147-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-39-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-148-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-40-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-69-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-36-red?style=flat-square)
 
@@ -157,4 +157,5 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 1201 |[Ugly Number III](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)|🟡 Medium |`chooseatype` | Dec 01, 2026 |
 | 1202 |[Smallest Strings With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-02)|🟡 Medium |`chooseatype` | Dec 02, 2026 |
 | 1203 |[Sort Groups By Group Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03)|🔴 Hard|`chooseatype` |Dec 03, 2026 |
-*Last updated:Thu,03 Dec 2026 06 :11am
+| 3884 |[First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04)|🟢 Easy |`chooseatype` | Dec 04, 2026 |
+*Last updated:Fri,04 Dec 2026 10 :11am

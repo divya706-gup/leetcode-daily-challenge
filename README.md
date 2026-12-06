@@ -3,10 +3,10 @@ Welcome to my LeetCode journey! 🎯
 This repository is a curated collection of my daily problem-solving efforts, featuring optimized solutions, clean code, and detailed complexity analysis. Built to track consistency and master data structures & algorithms.
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-149-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-150-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-40-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-70-yellow?style=flat-square)
-![Hard](https://img.shields.io/badge/Hard-36-red?style=flat-square)
+![Hard](https://img.shields.io/badge/Hard-37-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
 |---|---------|------------|----------|--------|
@@ -159,4 +159,5 @@ This repository is a curated collection of my daily problem-solving efforts, fea
 | 1203 |[Sort Groups By Group Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03)|🔴 Hard|`chooseatype` |Dec 03, 2026 |
 | 3884 |[First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question&envId=2026-12-04)|🟢 Easy |`chooseatype` | Dec 04, 2026 |
 | 3561 |[Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)|🟡 Medium |`chooseatype` | Dec 05, 2026 |
-*Last updated:Sat,05 Dec 2026 05:57pm
+| 2097 |[Valid Arrangements Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question&envId=2026-12-06)|🔴 Hard|`chooseatype` |Dec 03, 2026 |
+*Last updated:Sun,06 Dec 2026 10:57pm
